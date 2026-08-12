@@ -91,11 +91,11 @@ root@web-07:~# uname -a
 root@web-07:~# cat /etc/passwd
 ```
 
-![Manual SSH session captured](screenshots/02-manual-ssh-session.png)
+![Manual SSH session captured](cowrie-ssh-honeypot/screenshots/02-manual-ssh-session.png)
 
 Every command in that session was written to Cowrie's log with a timestamp, session ID, and source IP:
 
-![Cowrie log of the session](screenshots/03-cowrie-log-session.jpeg)
+![Cowrie log of the session](cowrie-ssh-honeypot/screenshots/03-cowrie-log-session.jpeg)
 
 ### Replaying the session with `playlog`
 
@@ -105,9 +105,9 @@ Cowrie records each TTY session so you can replay it keystroke-by-keystroke in r
 bin/playlog var/lib/cowrie/tty/<session-hash>
 ```
 
-![playlog replay](screenshots/06-playlog-replay.jpeg)
+![playlog replay](cowrie-ssh-honeypot/screenshots/06-playlog-replay.jpeg)
 
-🎥 **Watch the full replay:** [`videos/playlog-replay.mp4`](videos/playlog-replay.mp4) — a 39-second screen recording of the captured session being replayed keystroke-by-keystroke.
+🎥 **Watch the full replay:** [`videos/playlog-replay.mp4`](cowrie-ssh-honeypot/videos/playlog-replay.mp4) — a 39-second screen recording of the captured session being replayed keystroke-by-keystroke.
 
 ---
 
@@ -121,7 +121,7 @@ nmap 192.168.64.2 -O -sV -sC
 
 Nmap identifies port **2222/tcp** as `OpenSSH 9.2p1 Debian` — the banner Cowrie presents.
 
-![Nmap scan](screenshots/01-nmap-scan.jpeg)
+![Nmap scan](cowrie-ssh-honeypot/screenshots/01-nmap-scan.jpeg)
 
 > **Key finding:** the passive Nmap scan itself does **not** appear in Cowrie's logs. Cowrie logs *SSH interactions* (connections, login attempts, commands) — not raw port scans. Reconnaissance that never opens an SSH session flies under the honeypot's radar. Good to know where the detection boundary sits.
 
@@ -133,7 +133,7 @@ hydra -l root -P /usr/share/wordlists/rockyou.txt ssh://192.168.64.2:2222
 
 Hydra reports **15 "valid" passwords found**. Cowrie deliberately **accepts many passwords as successful** to lure the attacker deeper into the fake shell — so these "successes" are the honeypot working as designed, not a real compromise.
 
-![Hydra brute-force](screenshots/04-hydra-bruteforce.jpeg)
+![Hydra brute-force](cowrie-ssh-honeypot/screenshots/04-hydra-bruteforce.jpeg)
 
 Every one of the 1,000+ attempts was individually logged with timestamp, session ID, source IP, the exact `user/password` tried, and a `succeeded`/`failed` status:
 
@@ -141,9 +141,9 @@ Every one of the 1,000+ attempts was individually logged with timestamp, session
 grep "login" var/log/cowrie/cowrie.log
 ```
 
-![Login attempts in the log](screenshots/05-login-attempts-log.jpeg)
+![Login attempts in the log](cowrie-ssh-honeypot/screenshots/05-login-attempts-log.jpeg)
 
-📄 **Raw evidence:** the complete Cowrie log from this run is committed at [`logs/cowrie.log`](logs/cowrie.log) — 258 lines including the honeypot startup, every connection, and all login attempts with their real session IDs, timestamps, and source IPs.
+📄 **Raw evidence:** the complete Cowrie log from this run is committed at [`logs/cowrie.log`](cowrie-ssh-honeypot/logs/cowrie.log) — 258 lines including the honeypot startup, every connection, and all login attempts with their real session IDs, timestamps, and source IPs.
 
 ---
 
