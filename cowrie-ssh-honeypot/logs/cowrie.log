@@ -1,0 +1,258 @@
+2026-08-09T11:22:50.447819Z [cowrie.core.config#info] Reading configuration from ['etc/cowrie.cfg']
+2026-08-09T11:22:50.560301Z [cowrie.plugin#info] Python Version 3.14.4 (main, Jun 18 2026, 14:25:02) [GCC 15.2.0]
+2026-08-09T11:22:50.560318Z [cowrie.plugin#info] Twisted Version 26.4.0
+2026-08-09T11:22:50.560323Z [cowrie.plugin#info] Cowrie Version 3.0.11
+2026-08-09T11:22:50.560326Z [cowrie.plugin#info] Sensor UUID: 7b7c57ce-8f55-11f1-8000-8286976b240c
+2026-08-09T11:22:50.560842Z [cowrie.plugin#info] Loaded output engine: jsonlog
+2026-08-09T11:22:50.561675Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 26.4.0 (/home/voidx/Desktop/honeypot/cowrie/cowrie-env/bin/python3 3.14.4) starting up.
+2026-08-09T11:22:50.561702Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2026-08-09T11:22:50.564989Z [-] CowrieSSHFactory starting on 2222
+2026-08-09T11:22:50.565509Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0xec18fa1c5160>
+2026-08-09T11:22:50.606419Z [cowrie.ssh.factory.CowrieSSHFactory#info] Ready to accept SSH connections
+2026-08-09T11:25:23.065890Z [ssh,5bf65cb76033,192.168.64.3] New connection: 192.168.64.3:32980 (192.168.64.2:2222) [session: 5bf65cb76033]
+2026-08-09T11:25:23.071346Z [HoneyPotSSHTransport,0,192.168.64.3] connection lost
+2026-08-09T11:25:23.071511Z [ssh,5bf65cb76033,192.168.64.3] Connection lost after 5 milliseconds
+2026-08-09T11:25:34.461933Z [ssh,038620f93c68,192.168.64.3] New connection: 192.168.64.3:38800 (192.168.64.2:2222) [session: 038620f93c68]
+2026-08-09T11:25:34.462330Z [ssh,3299587b1455,192.168.64.3] New connection: 192.168.64.3:38806 (192.168.64.2:2222) [session: 3299587b1455]
+2026-08-09T11:25:34.468649Z [ssh,038620f93c68,192.168.64.3] Remote SSH version: SSH-1.5-NmapNSE_1.0
+2026-08-09T11:25:34.469317Z [ssh,3299587b1455,192.168.64.3] Remote SSH version: SSH-1.5-Nmap-SSH1-Hostkey
+2026-08-09T11:25:34.469446Z [HoneyPotSSHTransport,1,192.168.64.3] connection lost
+2026-08-09T11:25:34.469582Z [ssh,038620f93c68,192.168.64.3] Connection lost after 7 milliseconds
+2026-08-09T11:25:34.469660Z [HoneyPotSSHTransport,2,192.168.64.3] connection lost
+2026-08-09T11:25:34.469722Z [ssh,3299587b1455,192.168.64.3] Connection lost after 7 milliseconds
+2026-08-09T11:25:34.472458Z [ssh,b21b6fda9b96,192.168.64.3] New connection: 192.168.64.3:38814 (192.168.64.2:2222) [session: b21b6fda9b96]
+2026-08-09T11:25:34.477517Z [ssh,b21b6fda9b96,192.168.64.3] Remote SSH version: SSH-2.0-Nmap-SSH2-Hostkey
+2026-08-09T11:25:34.478493Z [ssh,b21b6fda9b96,192.168.64.3] SSH client hassh fingerprint: e788c657d1a22971d5026526ffd2e918
+2026-08-09T11:25:34.478593Z [HoneyPotSSHTransport,3,192.168.64.3] Disconnecting with error, code 3
+	reason: b"couldn't match all kex parts"
+2026-08-09T11:25:34.478694Z [HoneyPotSSHTransport,3,192.168.64.3] connection lost
+2026-08-09T11:25:34.478832Z [ssh,b21b6fda9b96,192.168.64.3] Connection lost after 6 milliseconds
+2026-08-09T11:25:34.484611Z [ssh,48e7e1549d75,192.168.64.3] New connection: 192.168.64.3:38820 (192.168.64.2:2222) [session: 48e7e1549d75]
+2026-08-09T11:25:34.489034Z [ssh,48e7e1549d75,192.168.64.3] Remote SSH version: SSH-2.0-Nmap-SSH2-Hostkey
+2026-08-09T11:25:34.489455Z [ssh,48e7e1549d75,192.168.64.3] SSH client hassh fingerprint: e788c657d1a22971d5026526ffd2e918
+2026-08-09T11:25:34.498394Z [HoneyPotSSHTransport,4,192.168.64.3] connection lost
+2026-08-09T11:25:34.498539Z [ssh,48e7e1549d75,192.168.64.3] Connection lost after 14 milliseconds
+2026-08-09T11:25:34.499758Z [ssh,9dd2e8001ad3,192.168.64.3] New connection: 192.168.64.3:38834 (192.168.64.2:2222) [session: 9dd2e8001ad3]
+2026-08-09T11:25:34.501044Z [ssh,9dd2e8001ad3,192.168.64.3] Remote SSH version: SSH-2.0-Nmap-SSH2-Hostkey
+2026-08-09T11:25:34.503798Z [ssh,9dd2e8001ad3,192.168.64.3] SSH client hassh fingerprint: e788c657d1a22971d5026526ffd2e918
+2026-08-09T11:25:34.547446Z [HoneyPotSSHTransport,5,192.168.64.3] connection lost
+2026-08-09T11:25:34.547587Z [ssh,9dd2e8001ad3,192.168.64.3] Connection lost after 48 milliseconds
+2026-08-09T11:25:34.548123Z [ssh,791817f8a6da,192.168.64.3] New connection: 192.168.64.3:38846 (192.168.64.2:2222) [session: 791817f8a6da]
+2026-08-09T11:25:34.549843Z [ssh,791817f8a6da,192.168.64.3] Remote SSH version: SSH-2.0-Nmap-SSH2-Hostkey
+2026-08-09T11:25:34.554535Z [ssh,791817f8a6da,192.168.64.3] SSH client hassh fingerprint: e788c657d1a22971d5026526ffd2e918
+2026-08-09T11:25:34.555141Z [HoneyPotSSHTransport,6,192.168.64.3] Disconnecting with error, code 3
+	reason: b"couldn't match all kex parts"
+2026-08-09T11:25:34.555592Z [HoneyPotSSHTransport,6,192.168.64.3] connection lost
+2026-08-09T11:25:34.555712Z [ssh,791817f8a6da,192.168.64.3] Connection lost after 8 milliseconds
+2026-08-09T11:25:34.556489Z [ssh,14649969988e,192.168.64.3] New connection: 192.168.64.3:38860 (192.168.64.2:2222) [session: 14649969988e]
+2026-08-09T11:25:34.560000Z [ssh,14649969988e,192.168.64.3] Remote SSH version: SSH-2.0-Nmap-SSH2-Hostkey
+2026-08-09T11:25:34.563730Z [ssh,14649969988e,192.168.64.3] SSH client hassh fingerprint: e788c657d1a22971d5026526ffd2e918
+2026-08-09T11:25:34.563804Z [HoneyPotSSHTransport,7,192.168.64.3] Disconnecting with error, code 3
+	reason: b"couldn't match all kex parts"
+2026-08-09T11:25:34.563909Z [HoneyPotSSHTransport,7,192.168.64.3] connection lost
+2026-08-09T11:25:34.563972Z [ssh,14649969988e,192.168.64.3] Connection lost after 7 milliseconds
+2026-08-09T11:25:34.565489Z [ssh,b521d26defe8,192.168.64.3] New connection: 192.168.64.3:38876 (192.168.64.2:2222) [session: b521d26defe8]
+2026-08-09T11:25:34.569556Z [ssh,b521d26defe8,192.168.64.3] Remote SSH version: SSH-2.0-Nmap-SSH2-Hostkey
+2026-08-09T11:25:34.570084Z [ssh,b521d26defe8,192.168.64.3] SSH client hassh fingerprint: e788c657d1a22971d5026526ffd2e918
+2026-08-09T11:25:34.612778Z [HoneyPotSSHTransport,8,192.168.64.3] connection lost
+2026-08-09T11:25:34.612923Z [ssh,b521d26defe8,192.168.64.3] Connection lost after 47 milliseconds
+2026-08-09T11:28:39.566519Z [ssh,cf80c3f37a67,192.168.64.3] New connection: 192.168.64.3:50150 (192.168.64.2:2222) [session: cf80c3f37a67]
+2026-08-09T11:28:39.566665Z [ssh,cf80c3f37a67,192.168.64.3] Remote SSH version: SSH-2.0-libssh_0.12.0
+2026-08-09T11:28:39.569682Z [ssh,cf80c3f37a67,192.168.64.3] SSH client hassh fingerprint: 015322ee8471fa8338c558a918183b11
+2026-08-09T11:28:40.056087Z [HoneyPotSSHTransport,9,192.168.64.3] Got remote error, code 11 reason: b'Bye Bye'
+2026-08-09T11:28:40.056295Z [HoneyPotSSHTransport,9,192.168.64.3] connection lost
+2026-08-09T11:28:40.056393Z [ssh,cf80c3f37a67,192.168.64.3] Connection lost after 490 milliseconds
+2026-08-09T11:28:40.310112Z [ssh,fa78fe282af5,192.168.64.3] New connection: 192.168.64.3:50166 (192.168.64.2:2222) [session: fa78fe282af5]
+2026-08-09T11:28:40.311086Z [ssh,8c1e8be4642b,192.168.64.3] New connection: 192.168.64.3:50168 (192.168.64.2:2222) [session: 8c1e8be4642b]
+2026-08-09T11:28:40.311386Z [ssh,edb6e0b9f6a7,192.168.64.3] New connection: 192.168.64.3:50186 (192.168.64.2:2222) [session: edb6e0b9f6a7]
+2026-08-09T11:28:40.311574Z [ssh,11ddb542c002,192.168.64.3] New connection: 192.168.64.3:50194 (192.168.64.2:2222) [session: 11ddb542c002]
+2026-08-09T11:28:40.311733Z [ssh,da0a3dfea494,192.168.64.3] New connection: 192.168.64.3:50198 (192.168.64.2:2222) [session: da0a3dfea494]
+2026-08-09T11:28:40.311886Z [ssh,e9103300017f,192.168.64.3] New connection: 192.168.64.3:50200 (192.168.64.2:2222) [session: e9103300017f]
+2026-08-09T11:28:40.312050Z [ssh,eedd1b926565,192.168.64.3] New connection: 192.168.64.3:50206 (192.168.64.2:2222) [session: eedd1b926565]
+2026-08-09T11:28:40.312233Z [ssh,3a6c903119ef,192.168.64.3] New connection: 192.168.64.3:50218 (192.168.64.2:2222) [session: 3a6c903119ef]
+2026-08-09T11:28:40.312373Z [ssh,e44b6c7907a5,192.168.64.3] New connection: 192.168.64.3:50232 (192.168.64.2:2222) [session: e44b6c7907a5]
+2026-08-09T11:28:40.312510Z [ssh,d098cd861cc8,192.168.64.3] New connection: 192.168.64.3:50240 (192.168.64.2:2222) [session: d098cd861cc8]
+2026-08-09T11:28:40.312649Z [ssh,e2a472258e4d,192.168.64.3] New connection: 192.168.64.3:50256 (192.168.64.2:2222) [session: e2a472258e4d]
+2026-08-09T11:28:40.312796Z [ssh,1134dbe948f5,192.168.64.3] New connection: 192.168.64.3:50260 (192.168.64.2:2222) [session: 1134dbe948f5]
+2026-08-09T11:28:40.312928Z [ssh,331eac2d5b9e,192.168.64.3] New connection: 192.168.64.3:50262 (192.168.64.2:2222) [session: 331eac2d5b9e]
+2026-08-09T11:28:40.313076Z [ssh,cf655bb04ec7,192.168.64.3] New connection: 192.168.64.3:50266 (192.168.64.2:2222) [session: cf655bb04ec7]
+2026-08-09T11:28:40.313237Z [ssh,8f7e1725be85,192.168.64.3] New connection: 192.168.64.3:50268 (192.168.64.2:2222) [session: 8f7e1725be85]
+2026-08-09T11:28:40.313375Z [ssh,b7e34f3017fb,192.168.64.3] New connection: 192.168.64.3:50272 (192.168.64.2:2222) [session: b7e34f3017fb]
+2026-08-09T11:28:40.313647Z [ssh,fa78fe282af5,192.168.64.3] Remote SSH version: SSH-2.0-libssh_0.12.0
+2026-08-09T11:28:40.313895Z [ssh,8c1e8be4642b,192.168.64.3] Remote SSH version: SSH-2.0-libssh_0.12.0
+2026-08-09T11:28:40.314015Z [ssh,edb6e0b9f6a7,192.168.64.3] Remote SSH version: SSH-2.0-libssh_0.12.0
+2026-08-09T11:28:40.314340Z [ssh,11ddb542c002,192.168.64.3] Remote SSH version: SSH-2.0-libssh_0.12.0
+2026-08-09T11:28:40.314702Z [ssh,da0a3dfea494,192.168.64.3] Remote SSH version: SSH-2.0-libssh_0.12.0
+2026-08-09T11:28:40.315024Z [ssh,e9103300017f,192.168.64.3] Remote SSH version: SSH-2.0-libssh_0.12.0
+2026-08-09T11:28:40.315662Z [ssh,eedd1b926565,192.168.64.3] Remote SSH version: SSH-2.0-libssh_0.12.0
+2026-08-09T11:28:40.315858Z [ssh,3a6c903119ef,192.168.64.3] Remote SSH version: SSH-2.0-libssh_0.12.0
+2026-08-09T11:28:40.316001Z [ssh,e44b6c7907a5,192.168.64.3] Remote SSH version: SSH-2.0-libssh_0.12.0
+2026-08-09T11:28:40.316119Z [ssh,d098cd861cc8,192.168.64.3] Remote SSH version: SSH-2.0-libssh_0.12.0
+2026-08-09T11:28:40.316362Z [ssh,e2a472258e4d,192.168.64.3] Remote SSH version: SSH-2.0-libssh_0.12.0
+2026-08-09T11:28:40.316577Z [ssh,1134dbe948f5,192.168.64.3] Remote SSH version: SSH-2.0-libssh_0.12.0
+2026-08-09T11:28:40.316709Z [ssh,331eac2d5b9e,192.168.64.3] Remote SSH version: SSH-2.0-libssh_0.12.0
+2026-08-09T11:28:40.316842Z [ssh,cf655bb04ec7,192.168.64.3] Remote SSH version: SSH-2.0-libssh_0.12.0
+2026-08-09T11:28:40.316948Z [ssh,8f7e1725be85,192.168.64.3] Remote SSH version: SSH-2.0-libssh_0.12.0
+2026-08-09T11:28:40.317034Z [ssh,b7e34f3017fb,192.168.64.3] Remote SSH version: SSH-2.0-libssh_0.12.0
+2026-08-09T11:28:40.317334Z [ssh,fa78fe282af5,192.168.64.3] SSH client hassh fingerprint: 015322ee8471fa8338c558a918183b11
+2026-08-09T11:28:40.317534Z [ssh,8c1e8be4642b,192.168.64.3] SSH client hassh fingerprint: 015322ee8471fa8338c558a918183b11
+2026-08-09T11:28:40.317693Z [ssh,edb6e0b9f6a7,192.168.64.3] SSH client hassh fingerprint: 015322ee8471fa8338c558a918183b11
+2026-08-09T11:28:40.317837Z [ssh,11ddb542c002,192.168.64.3] SSH client hassh fingerprint: 015322ee8471fa8338c558a918183b11
+2026-08-09T11:28:40.317981Z [ssh,da0a3dfea494,192.168.64.3] SSH client hassh fingerprint: 015322ee8471fa8338c558a918183b11
+2026-08-09T11:28:40.318121Z [ssh,e9103300017f,192.168.64.3] SSH client hassh fingerprint: 015322ee8471fa8338c558a918183b11
+2026-08-09T11:28:40.318535Z [ssh,eedd1b926565,192.168.64.3] SSH client hassh fingerprint: 015322ee8471fa8338c558a918183b11
+2026-08-09T11:28:40.318767Z [ssh,d098cd861cc8,192.168.64.3] SSH client hassh fingerprint: 015322ee8471fa8338c558a918183b11
+2026-08-09T11:28:40.318926Z [ssh,e44b6c7907a5,192.168.64.3] SSH client hassh fingerprint: 015322ee8471fa8338c558a918183b11
+2026-08-09T11:28:40.319086Z [ssh,3a6c903119ef,192.168.64.3] SSH client hassh fingerprint: 015322ee8471fa8338c558a918183b11
+2026-08-09T11:28:40.319270Z [ssh,e2a472258e4d,192.168.64.3] SSH client hassh fingerprint: 015322ee8471fa8338c558a918183b11
+2026-08-09T11:28:40.319418Z [ssh,1134dbe948f5,192.168.64.3] SSH client hassh fingerprint: 015322ee8471fa8338c558a918183b11
+2026-08-09T11:28:40.319575Z [ssh,331eac2d5b9e,192.168.64.3] SSH client hassh fingerprint: 015322ee8471fa8338c558a918183b11
+2026-08-09T11:28:40.319718Z [ssh,cf655bb04ec7,192.168.64.3] SSH client hassh fingerprint: 015322ee8471fa8338c558a918183b11
+2026-08-09T11:28:40.319859Z [ssh,8f7e1725be85,192.168.64.3] SSH client hassh fingerprint: 015322ee8471fa8338c558a918183b11
+2026-08-09T11:28:40.320006Z [ssh,b7e34f3017fb,192.168.64.3] SSH client hassh fingerprint: 015322ee8471fa8338c558a918183b11
+2026-08-09T11:28:46.539143Z [ssh,eedd1b926565,192.168.64.3] login attempt [root/12345678] succeeded
+2026-08-09T11:28:46.539329Z [HoneyPotSSHTransport,16,192.168.64.3] Initialized emulated server as architecture: linux-x64-lsb
+2026-08-09T11:28:46.540128Z [ssh,da0a3dfea494,192.168.64.3] login attempt [root/rockyou] succeeded
+2026-08-09T11:28:46.540302Z [HoneyPotSSHTransport,14,192.168.64.3] Initialized emulated server as architecture: linux-x64-lsb
+2026-08-09T11:28:46.540656Z [ssh,8c1e8be4642b,192.168.64.3] login attempt [root/123456789] succeeded
+2026-08-09T11:28:46.540706Z [HoneyPotSSHTransport,11,192.168.64.3] Initialized emulated server as architecture: linux-x64-lsb
+2026-08-09T11:28:46.540945Z [ssh,fa78fe282af5,192.168.64.3] login attempt [root/12345] succeeded
+2026-08-09T11:28:46.540986Z [HoneyPotSSHTransport,10,192.168.64.3] Initialized emulated server as architecture: linux-x64-lsb
+2026-08-09T11:28:46.541236Z [ssh,edb6e0b9f6a7,192.168.64.3] login attempt [root/1234567] succeeded
+2026-08-09T11:28:46.541279Z [HoneyPotSSHTransport,12,192.168.64.3] Initialized emulated server as architecture: linux-x64-lsb
+2026-08-09T11:28:46.541490Z [ssh,11ddb542c002,192.168.64.3] login attempt [root/iloveyou] succeeded
+2026-08-09T11:28:46.541533Z [HoneyPotSSHTransport,13,192.168.64.3] Initialized emulated server as architecture: linux-x64-lsb
+2026-08-09T11:28:46.541739Z [ssh,e2a472258e4d,192.168.64.3] login attempt [root/monkey] succeeded
+2026-08-09T11:28:46.541775Z [HoneyPotSSHTransport,20,192.168.64.3] Initialized emulated server as architecture: linux-x64-lsb
+2026-08-09T11:28:46.541980Z [ssh,b7e34f3017fb,192.168.64.3] login attempt [root/123456] failed
+2026-08-09T11:28:46.542496Z [ssh,cf655bb04ec7,192.168.64.3] login attempt [root/msfadmin] succeeded
+2026-08-09T11:28:46.542558Z [HoneyPotSSHTransport,23,192.168.64.3] Initialized emulated server as architecture: linux-x64-lsb
+2026-08-09T11:28:46.542834Z [ssh,331eac2d5b9e,192.168.64.3] login attempt [root/babygirl] succeeded
+2026-08-09T11:28:46.542877Z [HoneyPotSSHTransport,22,192.168.64.3] Initialized emulated server as architecture: linux-x64-lsb
+2026-08-09T11:28:46.543107Z [ssh,e9103300017f,192.168.64.3] login attempt [root/abc123] succeeded
+2026-08-09T11:28:46.543144Z [HoneyPotSSHTransport,15,192.168.64.3] Initialized emulated server as architecture: linux-x64-lsb
+2026-08-09T11:28:46.544099Z [ssh,3a6c903119ef,192.168.64.3] login attempt [root/princess] succeeded
+2026-08-09T11:28:46.544155Z [HoneyPotSSHTransport,17,192.168.64.3] Initialized emulated server as architecture: linux-x64-lsb
+2026-08-09T11:28:46.545031Z [ssh,e44b6c7907a5,192.168.64.3] login attempt [root/daniel] succeeded
+2026-08-09T11:28:46.545073Z [HoneyPotSSHTransport,18,192.168.64.3] Initialized emulated server as architecture: linux-x64-lsb
+2026-08-09T11:28:46.553247Z [HoneyPotSSHTransport,16,192.168.64.3] avatar root logging out
+2026-08-09T11:28:46.553327Z [HoneyPotSSHTransport,16,192.168.64.3] connection lost
+2026-08-09T11:28:46.553398Z [ssh,eedd1b926565,192.168.64.3] Connection lost after 6241 milliseconds
+2026-08-09T11:28:46.554354Z [HoneyPotSSHTransport,10,192.168.64.3] avatar root logging out
+2026-08-09T11:28:46.554399Z [HoneyPotSSHTransport,10,192.168.64.3] connection lost
+2026-08-09T11:28:46.554466Z [ssh,fa78fe282af5,192.168.64.3] Connection lost after 6244 milliseconds
+2026-08-09T11:28:46.554528Z [HoneyPotSSHTransport,13,192.168.64.3] avatar root logging out
+2026-08-09T11:28:46.554553Z [HoneyPotSSHTransport,13,192.168.64.3] connection lost
+2026-08-09T11:28:46.554597Z [ssh,11ddb542c002,192.168.64.3] Connection lost after 6243 milliseconds
+2026-08-09T11:28:46.554749Z [HoneyPotSSHTransport,11,192.168.64.3] avatar root logging out
+2026-08-09T11:28:46.554845Z [HoneyPotSSHTransport,11,192.168.64.3] connection lost
+2026-08-09T11:28:46.554914Z [ssh,8c1e8be4642b,192.168.64.3] Connection lost after 6244 milliseconds
+2026-08-09T11:28:46.556429Z [HoneyPotSSHTransport,17,192.168.64.3] avatar root logging out
+2026-08-09T11:28:46.556494Z [HoneyPotSSHTransport,17,192.168.64.3] connection lost
+2026-08-09T11:28:46.556551Z [ssh,3a6c903119ef,192.168.64.3] Connection lost after 6244 milliseconds
+2026-08-09T11:28:46.556605Z [HoneyPotSSHTransport,23,192.168.64.3] avatar root logging out
+2026-08-09T11:28:46.556629Z [HoneyPotSSHTransport,23,192.168.64.3] connection lost
+2026-08-09T11:28:46.556670Z [ssh,cf655bb04ec7,192.168.64.3] Connection lost after 6244 milliseconds
+2026-08-09T11:28:46.556716Z [HoneyPotSSHTransport,12,192.168.64.3] avatar root logging out
+2026-08-09T11:28:46.556738Z [HoneyPotSSHTransport,12,192.168.64.3] connection lost
+2026-08-09T11:28:46.556775Z [ssh,edb6e0b9f6a7,192.168.64.3] Connection lost after 6245 milliseconds
+2026-08-09T11:28:46.557098Z [HoneyPotSSHTransport,18,192.168.64.3] avatar root logging out
+2026-08-09T11:28:46.557142Z [HoneyPotSSHTransport,18,192.168.64.3] connection lost
+2026-08-09T11:28:46.557229Z [ssh,e44b6c7907a5,192.168.64.3] Connection lost after 6245 milliseconds
+2026-08-09T11:28:46.557287Z [HoneyPotSSHTransport,22,192.168.64.3] avatar root logging out
+2026-08-09T11:28:46.557312Z [HoneyPotSSHTransport,22,192.168.64.3] connection lost
+2026-08-09T11:28:46.557355Z [ssh,331eac2d5b9e,192.168.64.3] Connection lost after 6244 milliseconds
+2026-08-09T11:28:46.557404Z [HoneyPotSSHTransport,15,192.168.64.3] avatar root logging out
+2026-08-09T11:28:46.557426Z [HoneyPotSSHTransport,15,192.168.64.3] connection lost
+2026-08-09T11:28:46.557468Z [ssh,e9103300017f,192.168.64.3] Connection lost after 6246 milliseconds
+2026-08-09T11:28:46.557518Z [HoneyPotSSHTransport,14,192.168.64.3] avatar root logging out
+2026-08-09T11:28:46.557543Z [HoneyPotSSHTransport,14,192.168.64.3] connection lost
+2026-08-09T11:28:46.557582Z [ssh,da0a3dfea494,192.168.64.3] Connection lost after 6246 milliseconds
+2026-08-09T11:28:46.557626Z [HoneyPotSSHTransport,20,192.168.64.3] avatar root logging out
+2026-08-09T11:28:46.557651Z [HoneyPotSSHTransport,20,192.168.64.3] connection lost
+2026-08-09T11:28:46.557688Z [ssh,e2a472258e4d,192.168.64.3] Connection lost after 6245 milliseconds
+2026-08-09T11:28:46.581948Z [ssh,d098cd861cc8,192.168.64.3] login attempt [root/nicole] succeeded
+2026-08-09T11:28:46.582017Z [HoneyPotSSHTransport,19,192.168.64.3] Initialized emulated server as architecture: linux-x64-lsb
+2026-08-09T11:28:46.582421Z [ssh,8f7e1725be85,192.168.64.3] login attempt [root/lovely] succeeded
+2026-08-09T11:28:46.582481Z [HoneyPotSSHTransport,24,192.168.64.3] Initialized emulated server as architecture: linux-x64-lsb
+2026-08-09T11:28:46.582793Z [ssh,1134dbe948f5,192.168.64.3] login attempt [root/password] succeeded
+2026-08-09T11:28:46.582834Z [HoneyPotSSHTransport,21,192.168.64.3] Initialized emulated server as architecture: linux-x64-lsb
+2026-08-09T11:28:46.594756Z [HoneyPotSSHTransport,19,192.168.64.3] avatar root logging out
+2026-08-09T11:28:46.594828Z [HoneyPotSSHTransport,19,192.168.64.3] connection lost
+2026-08-09T11:28:46.594889Z [ssh,d098cd861cc8,192.168.64.3] Connection lost after 6282 milliseconds
+2026-08-09T11:28:46.594952Z [HoneyPotSSHTransport,24,192.168.64.3] avatar root logging out
+2026-08-09T11:28:46.594976Z [HoneyPotSSHTransport,24,192.168.64.3] connection lost
+2026-08-09T11:28:46.595018Z [ssh,8f7e1725be85,192.168.64.3] Connection lost after 6282 milliseconds
+2026-08-09T11:28:46.595940Z [HoneyPotSSHTransport,21,192.168.64.3] avatar root logging out
+2026-08-09T11:28:46.596046Z [HoneyPotSSHTransport,21,192.168.64.3] connection lost
+2026-08-09T11:28:46.596118Z [ssh,1134dbe948f5,192.168.64.3] Connection lost after 6283 milliseconds
+2026-08-09T11:28:47.548942Z [HoneyPotSSHTransport,25,192.168.64.3] connection lost
+2026-08-09T11:28:47.549477Z [ssh,b7e34f3017fb,192.168.64.3] Connection lost after 7236 milliseconds
+2026-08-09T11:37:38.425359Z [ssh,d5459c3b04a8,192.168.64.3] New connection: 192.168.64.3:49492 (192.168.64.2:2222) [session: d5459c3b04a8]
+2026-08-09T11:37:38.426649Z [ssh,d5459c3b04a8,192.168.64.3] Remote SSH version: SSH-2.0-OpenSSH_10.3p1 Debian-4
+2026-08-09T11:37:38.429601Z [ssh,d5459c3b04a8,192.168.64.3] SSH client hassh fingerprint: eeca2460550b9ded084ecf2f70a75356
+2026-08-09T11:37:45.866942Z [ssh,d5459c3b04a8,192.168.64.3] login attempt [root/12345] succeeded
+2026-08-09T11:37:45.867401Z [HoneyPotSSHTransport,26,192.168.64.3] Initialized emulated server as architecture: linux-x64-lsb
+2026-08-09T11:37:45.869818Z [HoneyPotSSHTransport,26,192.168.64.3] channel open
+2026-08-09T11:37:45.873902Z [SSHChannel session (0) on SSHService b'ssh-connection' on HoneyPotSSHTransport,26,192.168.64.3] Handling pty request: b'xterm-256color' (45, 156, 0, 0)
+2026-08-09T11:37:45.874165Z [ssh,d5459c3b04a8,192.168.64.3] Terminal Size: 156 45
+2026-08-09T11:37:45.874497Z [ssh,d5459c3b04a8,192.168.64.3] request_env: COLORTERM=truecolor
+2026-08-09T11:37:45.874686Z [ssh,d5459c3b04a8,192.168.64.3] request_env: LANG=en_IN
+2026-08-09T11:37:45.874807Z [SSHChannel session (0) on SSHService b'ssh-connection' on HoneyPotSSHTransport,26,192.168.64.3] Getting shell
+2026-08-09T11:37:50.761762Z [ssh,d5459c3b04a8,192.168.64.3] CMD: pwd
+2026-08-09T11:37:50.766781Z [HoneyPotSSHTransport,26,192.168.64.3] Command found: pwd 
+2026-08-09T11:37:55.432154Z [ssh,d5459c3b04a8,192.168.64.3] CMD: ls
+2026-08-09T11:37:55.434420Z [HoneyPotSSHTransport,26,192.168.64.3] Command found: ls 
+2026-08-09T11:38:06.880740Z [ssh,d5459c3b04a8,192.168.64.3] CMD: whoami
+2026-08-09T11:38:06.882956Z [HoneyPotSSHTransport,26,192.168.64.3] Command found: whoami 
+2026-08-09T11:38:10.341620Z [ssh,d5459c3b04a8,192.168.64.3] CMD: uname -a
+2026-08-09T11:38:10.343671Z [HoneyPotSSHTransport,26,192.168.64.3] Command found: uname -a
+2026-08-09T11:38:24.896736Z [ssh,d5459c3b04a8,192.168.64.3] CMD: cat /etc/passwd
+2026-08-09T11:38:24.900367Z [HoneyPotSSHTransport,26,192.168.64.3] Command found: cat /etc/passwd
+2026-08-09T11:38:37.487540Z [ssh,d5459c3b04a8,192.168.64.3] CMD: exit
+2026-08-09T11:38:37.489629Z [HoneyPotSSHTransport,26,192.168.64.3] Command found: exit 
+2026-08-09T11:38:37.490297Z [HoneyPotSSHTransport,26,192.168.64.3] exitCode: 0
+2026-08-09T11:38:37.491160Z [ssh,d5459c3b04a8,192.168.64.3] Closing TTY Log: var/lib/cowrie/tty/4ccc59972f9a4839da741b28b1adaf15fe146ecd994c4e468ac022557355352a after 51616 milliseconds
+2026-08-09T11:38:37.491384Z [HoneyPotSSHTransport,26,192.168.64.3] sending close 0
+2026-08-09T11:38:37.493132Z [HoneyPotSSHTransport,26,192.168.64.3] remote close
+2026-08-09T11:38:37.493352Z [HoneyPotSSHTransport,26,192.168.64.3] Got remote error, code 11 reason: b'disconnected by user'
+2026-08-09T11:38:37.493755Z [HoneyPotSSHTransport,26,192.168.64.3] avatar root logging out
+2026-08-09T11:38:37.493913Z [HoneyPotSSHTransport,26,192.168.64.3] connection lost
+2026-08-09T11:38:37.494054Z [ssh,d5459c3b04a8,192.168.64.3] Connection lost after 59068 milliseconds
+2026-08-09T11:54:01.190540Z [twisted.internet.base#info] Received SIGTERM, shutting down.
+2026-08-09T11:54:01.191577Z [-] (TCP Port 2222 Closed)
+2026-08-09T11:54:01.191812Z [cowrie.ssh.factory.CowrieSSHFactory#info] Stopping factory <cowrie.ssh.factory.CowrieSSHFactory object at 0xec18fa1c5160>
+2026-08-09T11:54:01.192605Z [twisted.internet.base#info] Main loop terminated.
+2026-08-09T11:54:01.192943Z [twisted.scripts._twistd_unix.UnixAppLogger#info] Server Shut Down.
+2026-08-09T12:40:58.245948Z [cowrie.core.config#info] Reading configuration from ['etc/cowrie.cfg']
+2026-08-09T12:40:58.361688Z [cowrie.plugin#info] Python Version 3.14.4 (main, Jun 18 2026, 14:25:02) [GCC 15.2.0]
+2026-08-09T12:40:58.361704Z [cowrie.plugin#info] Twisted Version 26.4.0
+2026-08-09T12:40:58.361709Z [cowrie.plugin#info] Cowrie Version 3.0.11
+2026-08-09T12:40:58.361712Z [cowrie.plugin#info] Sensor UUID: 7b7c57ce-8f55-11f1-8000-8286976b240c
+2026-08-09T12:40:58.362268Z [cowrie.plugin#info] Loaded output engine: jsonlog
+2026-08-09T12:40:58.363094Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 26.4.0 (/home/voidx/Desktop/honeypot/cowrie/cowrie-env/bin/python3 3.14.4) starting up.
+2026-08-09T12:40:58.363122Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2026-08-09T12:40:58.366114Z [-] CowrieSSHFactory starting on 2222
+2026-08-09T12:40:58.366551Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0xef934a789160>
+2026-08-09T12:40:58.406363Z [cowrie.ssh.factory.CowrieSSHFactory#info] Ready to accept SSH connections
+2026-08-09T12:41:09.501087Z [twisted.internet.base#info] Received SIGTERM, shutting down.
+2026-08-09T12:41:09.501636Z [-] (TCP Port 2222 Closed)
+2026-08-09T12:41:09.501832Z [cowrie.ssh.factory.CowrieSSHFactory#info] Stopping factory <cowrie.ssh.factory.CowrieSSHFactory object at 0xef934a789160>
+2026-08-09T12:41:09.502042Z [twisted.internet.base#info] Main loop terminated.
+2026-08-09T12:41:09.502191Z [twisted.scripts._twistd_unix.UnixAppLogger#info] Server Shut Down.
+2026-08-09T12:41:39.071312Z [cowrie.core.config#info] Reading configuration from ['etc/cowrie.cfg']
+2026-08-09T12:41:39.142406Z [cowrie.plugin#info] Python Version 3.14.4 (main, Jun 18 2026, 14:25:02) [GCC 15.2.0]
+2026-08-09T12:41:39.142420Z [cowrie.plugin#info] Twisted Version 26.4.0
+2026-08-09T12:41:39.142424Z [cowrie.plugin#info] Cowrie Version 3.0.11
+2026-08-09T12:41:39.142427Z [cowrie.plugin#info] Sensor UUID: 7b7c57ce-8f55-11f1-8000-8286976b240c
+2026-08-09T12:41:39.142713Z [cowrie.plugin#info] Loaded output engine: jsonlog
+2026-08-09T12:41:39.143323Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 26.4.0 (/home/voidx/Desktop/honeypot/cowrie/cowrie-env/bin/python3 3.14.4) starting up.
+2026-08-09T12:41:39.143350Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2026-08-09T12:41:39.146587Z [-] CowrieSSHFactory starting on 2222
+2026-08-09T12:41:39.146957Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0xe82381979160>
+2026-08-09T12:41:39.185149Z [cowrie.ssh.factory.CowrieSSHFactory#info] Ready to accept SSH connections
+2026-08-09T12:42:33.559238Z [twisted.internet.base#info] Received SIGTERM, shutting down.
+2026-08-09T12:42:33.559901Z [-] (TCP Port 2222 Closed)
+2026-08-09T12:42:33.560054Z [cowrie.ssh.factory.CowrieSSHFactory#info] Stopping factory <cowrie.ssh.factory.CowrieSSHFactory object at 0xe82381979160>
+2026-08-09T12:42:33.560264Z [twisted.internet.base#info] Main loop terminated.
+2026-08-09T12:42:33.560445Z [twisted.scripts._twistd_unix.UnixAppLogger#info] Server Shut Down.
